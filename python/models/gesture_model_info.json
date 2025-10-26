@@ -1,0 +1,11 @@
+{
+  "num_classes": 3,
+  "classes": [
+    "GOODBYE",
+    "HELLO",
+    "THANK_YOU"
+  ],
+  "sequence_length": 30,
+  "num_landmarks": 63,
+  "created": "2025-10-26T11:12:03.703240"
+}
